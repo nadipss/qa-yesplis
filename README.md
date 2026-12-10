@@ -35,3 +35,9 @@ Hasil: `laporan.html` (ringkasan Pass/Fail) dan folder `hasil_uji/` (screenshot 
 - Pengujian hanya membaca halaman publik. Tidak ada login, pembelian, atau pembayaran.
 - Jeda 0,5 detik antar aksi (`--slowmo 500` di `pytest.ini`) agar tidak mengganggu layanan.
 - Keyword event dapat diubah: `set EVENT_KEYWORD=nama_event` (Windows) / `export EVENT_KEYWORD=nama_event`.
+
+## Anggota Kontribusi
+1. Nadif Raditya Rifdah (23670009)
+2. Rahul Candra Kirana (23670019)
+3. Muhammad Ammar Fayiz (23670024)
+4. Alif Hikmatul Faqi (23670014)
